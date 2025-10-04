@@ -4,7 +4,7 @@
 }
 
 .head{
-    background-image: url(./bg.jpeg);
+    background-image: url(./background.jpg);
     background-repeat: no-repeat;
     background-size: cover;
      border: 8px solid greenyellow;
@@ -209,6 +209,7 @@ ul{
     margin-left: 100px;
     font-size: larger;
 }
+
 
 
 
